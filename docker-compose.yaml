@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  web-todo-list:
+    build: .
+    container_name: container_todo_list
+    ports:
+      - "8888:80"
